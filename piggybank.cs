@@ -15,6 +15,7 @@ public class PiggyBank
     {
         // 設定主控台字體顏色
         Console.OutputEncoding = System.Text.Encoding.UTF8;
+        Console.InputEncoding = System.Text.Encoding.UTF8;
         
         // 歡迎訊息
         DisplayHeader();
